@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+<head><meta name="robots" content="noindex,nofollow,noarchive">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brasa y Barra · Restaurante-cafetería en Madrid sur</title>
+<meta name="description" content="Restaurante-cafetería en Madrid sur: desayunos, menú del día y celebraciones. Reserva tu mesa.">
+<meta name="theme-color" content="#100904">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Brasa y Barra", "telephone": "+34 600 000 000", "address": {"@type": "PostalAddress", "streetAddress": "C. Mayor, 1", "postalCode": "28000", "addressLocality": "Madrid sur", "addressCountry": "ES"}, "servesCuisine": "Restaurante y cafetería"}</script>
+<style>
+:root{--bg:#100904;--ink:#ffedd7;--muted:#bfae98;--accent:#382416;--accent-2:#4a3220;--on-accent:#ffedd7;--line:#40372e;--card:#382416;--ph:#1b120a;--display:'Inter',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif;--dw:500;--ls:0;--r:36px;--rf:0px}
+
+:root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-io:cubic-bezier(.77,0,.175,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:var(--dw,600);line-height:1.05;letter-spacing:var(--ls,0);text-wrap:balance}
+p{text-wrap:pretty}
+ul{padding:0;list-style:none}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;font:700 1rem var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer;border-radius:var(--r,999px);transition:transform 160ms var(--ease-out),background-color 160ms ease,color 160ms ease,box-shadow 160ms var(--ease-out);-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--accent);color:var(--on-accent,#fff)}
+.btn[disabled]{opacity:.6;pointer-events:none}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+button{font:inherit;color:inherit}
+form{display:grid;gap:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.row2{grid-template-columns:1fr}}
+label{display:grid;gap:6px;font-size:.88rem;font-weight:700}
+input,select,textarea{font:400 1rem var(--body);color:var(--ink);background:var(--field,#fff);border:2px solid var(--line);border-radius:var(--rf,10px);padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:100px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 22%,transparent)}
+.hp{position:absolute;left:-9999px;opacity:0}
+.status{font-size:.95rem;min-height:1.4em}
+.status.ok{font-weight:700}
+.ph{position:relative;overflow:hidden;background:var(--ph);isolation:isolate}
+.ph::after{content:attr(data-label);position:absolute;inset:auto 12px 10px auto;font-size:.72rem;opacity:.55;z-index:-1;text-align:right;max-width:80%}
+.ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:10px 0;font-size:1rem;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.hours tr.today td{font-weight:700}
+.open-now{display:inline-flex;align-items:center;gap:8px;font-size:.92rem;font-weight:700}
+.dot{width:10px;height:10px;border-radius:50%;background:#999;flex:none}
+.open-now.on .dot{background:#2f9e5b;box-shadow:0 0 0 4px color-mix(in srgb,#2f9e5b 25%,transparent)}
+.open-now.off .dot{background:#d9482f}
+footer{padding:32px 0 44px;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none}
+.callbar .btn{width:100%;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+@media(max-width:760px){.callbar{display:block}body{padding-bottom:76px}}
+.cur{position:fixed;left:-42px;top:-42px;width:84px;height:84px;border-radius:50%;background:var(--cur,#ff3d81);color:var(--cur-ink,#14165c);display:grid;place-items:center;pointer-events:none;z-index:200;scale:.16;opacity:0;transition:scale 220ms var(--ease-out),opacity 200ms ease;will-change:transform}
+.cur.on{opacity:1}.cur.link{scale:.42}.cur.big{scale:1}
+.cur span{font:700 .8rem/1 var(--body);opacity:0;transition:opacity 160ms ease;text-align:center}.cur.big span{opacity:1}
+@media(hover:none),(pointer:coarse){.cur{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:active{transform:none}.cur{display:none}}
+
+
+.nav{position:absolute;left:0;right:0;top:0;z-index:5;color:var(--nv,var(--ink))}
+.nav .wrap{display:flex;align-items:center;gap:22px;height:72px}
+.brand{font:var(--bf,400 1.5rem/1 var(--display));text-decoration:none;margin-right:auto}
+.nav ul{display:flex;gap:24px}.nav ul a{text-decoration:none;font-weight:600;padding:10px 0}
+@media(hover:hover) and (pointer:fine){.nav ul a:hover{opacity:.7}}
+.nav .btn{min-height:42px;padding:0 18px}
+@media(max-width:720px){.nav ul{display:none}}
+.hor{background:var(--hb);color:var(--hi);padding:clamp(48px,8vw,96px) 0;--line:color-mix(in srgb,var(--hi) 25%,transparent)}
+.hor .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,6vw,80px);align-items:center}
+.hor h2,.res h2{font:var(--hf,400 clamp(2rem,4.6vw,3.4rem)/1.05 var(--display))}
+.big{font:var(--bigf,400 clamp(5rem,16vw,12rem)/.85 var(--display))}
+.big small{display:block;font:600 1.1rem/1.35 var(--body);margin-top:16px}
+.hor .open-now{margin:12px 0}
+.hor .hours tr.today td:first-child::after{content:" (hoy)";color:var(--hacc,currentColor);font-weight:700}
+.hor address{font-style:normal;font-weight:600;margin-top:16px}
+.hor .btn{margin-top:14px}
+.hor .btn-line{border-color:var(--hi);color:var(--hi)}
+@media(hover:hover) and (pointer:fine){.hor .btn-line:hover{background:var(--hi);color:var(--hb)}}
+@media(max-width:800px){.hor .wrap{grid-template-columns:1fr}}
+.res{background:var(--rb);color:var(--ri);padding:clamp(56px,9vw,112px) 0;--ink:var(--ri);--field:var(--rfield);--line:var(--rline);--accent:var(--racc);--on-accent:var(--ron);--rf:12px}
+.res .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,80px);align-items:start}
+.res .lead{margin-top:14px;max-width:36ch;opacity:.88}
+.res .btn-primary{background:var(--racc);color:var(--ron)}
+.res .status,.res .status.ok,.res .status.err{color:inherit;opacity:.9}
+.res select option{color:#222}
+@media(max-width:860px){.res .wrap{grid-template-columns:1fr}}
+footer{background:var(--fb,#111);color:var(--fi,#ddd)}footer a{color:inherit}
+
+:root{--wal:#100904;--cr:#ffedd7;--ba:#382416;--ck:#40372e;--dr:#6c5f51;--em:#dc5000;--cur:#ffedd7;--cur-ink:#100904;--focus:#ffedd7;
+--nv:#ffedd7;--hb:#100904;--hi:#ffedd7;--hacc:#dc5000;--rb:#100904;--ri:#ffedd7;--rfield:transparent;--rline:#ffedd7;--racc:#382416;--ron:#ffedd7;--fb:#100904;--fi:#bfae98;--bf:500 .85rem/1 var(--body);--hf:500 clamp(1.8rem,3.6vw,2.6rem)/.9 var(--display);--bigf:500 clamp(5rem,16vw,12rem)/.85 var(--display)}
+h1,h2,h3,.big,.btn,label,.hours td,address,.nav,.open-now,footer{text-transform:uppercase}
+.btn{border-radius:36px;font:500 .8rem/1 var(--body);min-height:46px;padding:0 26px;border:1px solid var(--ck);letter-spacing:0}
+.btn-primary{background:var(--ba);color:var(--cr)}
+.btn-line{border:1px solid var(--cr);color:var(--cr);background:transparent;border-radius:23px}
+@media(hover:hover) and (pointer:fine){.btn-primary:hover{background:#4a3220;transform:none}.btn-line:hover{background:var(--cr);color:var(--wal)}}
+.cur{font-weight:500;text-transform:uppercase}
+.callbar .btn{box-shadow:none;border:1px solid var(--ck)}
+.nav ul{gap:28px}.nav ul a{font:500 .75rem/1 var(--body);padding:10px 0;border-bottom:1px dashed transparent}
+@media(hover:hover) and (pointer:fine){.nav ul a:hover{opacity:1;border-bottom-color:var(--cr)}}
+.nav .btn{min-height:36px;padding:0 18px;background:transparent;border:1px solid var(--cr);color:var(--cr);border-radius:23px;font-size:.72rem}
+@media(hover:hover) and (pointer:fine){.nav .btn:hover{background:var(--cr);color:var(--wal)}}
+.hero{position:relative;min-height:100svh;background:var(--wal);color:var(--cr);display:flex;align-items:center;overflow:hidden;touch-action:pan-y}
+.roots{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,72px);align-items:center;padding:120px 0 56px;pointer-events:none;width:min(1120px,100% - 40px)}
+.hero .wrap a{pointer-events:auto}
+.hero h1{font:500 clamp(2.1rem,4.6vw,4rem)/.9 var(--display)}
+.hero .lead{margin-top:22px;max-width:34ch;font:400 clamp(1.1rem,1.9vw,1.45rem)/1.26 var(--body);color:var(--cr)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.rate{margin-top:20px;font:500 .75rem/1.2 var(--body);text-transform:uppercase;display:flex;align-items:baseline;gap:10px}.rate b{font:500 1.7rem/1 var(--display);color:var(--em)}
+.shot{justify-self:center;width:100%;max-width:440px;aspect-ratio:4/5;position:relative;overflow:hidden;background:#1b120a}
+.shot .ph{position:absolute;inset:0;aspect-ratio:auto;border-radius:0;background:#1b120a}.shot .ph::after{color:var(--dr)}
+.side{position:absolute;right:14px;top:50%;z-index:2;writing-mode:vertical-rl;transform:translateY(-50%) rotate(180deg);font:500 .7rem/1 var(--body);text-transform:uppercase;pointer-events:none}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.shot{max-width:260px;justify-self:start}.side{display:none}}
+.dia{background:var(--wal);color:var(--cr);padding:clamp(56px,9vw,120px) 0;border-top:1px dashed var(--ck)}
+.dia .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,88px);align-items:start}
+.dia h2{font:500 clamp(2rem,4.2vw,3.2rem)/.9 var(--display);max-width:14ch}
+.dia ul{margin:0}
+.pn{display:grid;gap:10px;padding:24px 0;border-top:1px dashed var(--ck)}
+.pn:last-child{border-bottom:1px dashed var(--ck)}
+.pn b{font:500 clamp(1.1rem,2vw,1.5rem)/1 var(--display);text-transform:uppercase}
+.pn span{font:400 clamp(1.05rem,1.7vw,1.3rem)/1.26 var(--body);color:#d9c9b3;max-width:34ch}
+@media(max-width:800px){.dia .wrap{grid-template-columns:1fr}}
+.strip{background:var(--wal);border-top:1px dashed var(--ck)}
+.strip .wrap{width:100%;display:block}
+.strip .ph{aspect-ratio:21/9;border-radius:0;background:#1b120a}.strip .ph::after{color:var(--dr)}
+.hor{border-top:1px dashed var(--ck);--line:var(--ck)}
+.hor .hours td{border-bottom:1px dashed var(--ck);font:500 .8rem/1.2 var(--body)}
+.hor .big small{font:400 1.1rem/1.3 var(--body);text-transform:none}
+.hor address{font:500 .8rem/1.5 var(--body)}
+.hor .open-now{font:500 .75rem/1 var(--body)}
+.res{border-top:1px dashed var(--ck)}
+.res .lead{font:400 1.15rem/1.3 var(--body);opacity:1;max-width:30ch}
+.res label{font:500 .72rem/1 var(--body)}
+.res input,.res select,.res textarea{background:transparent;border:0;border-bottom:1px solid var(--cr);border-radius:0;padding:12px 2px;color:var(--cr);color-scheme:dark;font:400 1rem var(--body)}
+.res input::placeholder,.res textarea::placeholder{color:#a99a86}
+.res input:focus,.res select:focus,.res textarea:focus{box-shadow:none;border-bottom-color:var(--em)}
+.res select option{color:#222}
+.res .btn-primary{border:1px solid var(--ck)}
+footer{border-top:1px dashed var(--ck);font-size:.75rem}
+
+
+/*EXTRAS*/
+.consent{display:flex!important;gap:10px;align-items:flex-start;font-weight:400!important;font-size:.84rem!important;line-height:1.45;color:var(--muted)}
+.consent input{width:20px;height:20px;min-height:20px;padding:0;margin:2px 0 0;flex:none;accent-color:var(--accent,#222)}
+.consent a{color:inherit;text-decoration:underline}
+footer a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.wa{position:fixed;right:16px;bottom:16px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.28);transition:transform 160ms var(--ease-out,ease),box-shadow 200ms ease}
+.wa:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.wa:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.32)}}
+@media(max-width:760px){.wa{display:none}.callbar.has-wa{display:flex;gap:10px}.callbar.has-wa .btn:first-child{flex:1;width:auto}.callbar .wa-in{width:56px;flex:none;padding:0;background:#25d366;border-color:#25d366;box-shadow:0 10px 30px rgba(0,0,0,.22)}.callbar .wa-in svg{width:28px;height:28px}}
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%23382416'/%3E%3Ctext%20x='32'%20y='43'%20font-size='30'%20font-weight='700'%20font-family='Georgia%2Cserif'%20text-anchor='middle'%20fill='%23ffedd7'%3ERF%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="nav "><div class="wrap"><a class="brand" href="#top">Brasa y Barra</a><ul><li><a href="#dia">Todo el día</a></li><li><a href="#horario">Horario</a></li></ul><a class="btn btn-primary" href="#reservar">Reservar</a></div></header>
+<main id="top">
+
+<section class="hero" id="hero"><canvas class="roots" id="roots" aria-hidden="true"></canvas><div class="side" aria-hidden="true">Brasa y Barra · Madrid sur</div><div class="wrap">
+<div><h1>Desayuno, menú y celebraciones en Madrid sur.</h1>
+<p class="lead">Restaurante-cafetería de barrio. Tostadas por la mañana, menú del día y mesa para comuniones y comidas de grupo.</p>
+<div class="cta"><a class="btn btn-primary" href="#reservar">Reservar mesa</a><a class="btn btn-line" href="tel:+34600000000">600 000 000</a></div>
+<p class="rate"><b>★</b>Aquí irán tus opiniones de Google</p></div>
+<div class="shot"><div class="ph " data-label="Foto del local o de un plato" style=""><img src="img/hero.webp" alt="Foto del local o de un plato" onerror="this.remove()"></div></div>
+</div></section>
+<section class="dia" id="dia"><div class="wrap"><h2>Del primer café a la sobremesa</h2><ul><li class="pn"><b>Desayunos</b><span>Tostadas para todos los gustos, desde primera hora.</span></li><li class="pn"><b>Menú del día</b><span>Para comer entre semana, con sitio para aparcar en la puerta.</span></li><li class="pn"><b>Celebraciones</b><span>Comuniones y comidas de grupo. Cuéntanos cuántos sois.</span></li></ul></div></section>
+<section class="strip" aria-label="Fotos"><div class="wrap"><div class="ph " data-label="Foto 1" style=""><img loading="lazy" decoding="async" src="img/1.webp" alt="Foto 1" onerror="this.remove()"></div></div></section>
+<section class="hor" id="horario"><div class="wrap"><div class="big">7:00<small>de lunes a viernes<br>sábados desde las 9:00</small></div><div><h2>Cuándo y dónde</h2><div class="open-now"><span class="dot"></span><span>…</span></div><table class="hours"><tr data-d="1"><td>Lunes</td><td>7:00–23:00</td></tr><tr data-d="2"><td>Martes</td><td>7:00–23:00</td></tr><tr data-d="3"><td>Miércoles</td><td>7:00–23:00</td></tr><tr data-d="4"><td>Jueves</td><td>7:00–23:00</td></tr><tr data-d="5"><td>Viernes</td><td>7:00–23:00</td></tr><tr data-d="6"><td>Sábado</td><td>9:00–23:00</td></tr><tr data-d="0"><td>Domingo</td><td>9:00–20:00</td></tr></table><address>C. Mayor, 1<br>28000 Madrid sur</address><a class="btn btn-line" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Brasa+y+Barra">Cómo llegar</a></div></div></section><section class="res" id="reservar"><div class="wrap"><div><h2>Reserva tu mesa</h2><p class="lead">Dinos el día, la hora y cuántos sois. Si es una celebración, cuéntanoslo y te llamamos.</p></div><div><form data-formspree method="POST" novalidate><div class="row2"><label>Nombre<input name="nombre" required autocomplete="name"></label><label>Teléfono<input name="telefono" type="tel" required autocomplete="tel"></label></div><div class="row2"><label>Día<input name="dia" type="date" required></label><label>Personas<input name="personas" type="number" min="1" value="4" required></label></div><label>Comentarios<textarea name="mensaje" placeholder="Alergias, celebración, trona…"></textarea></label><input type="hidden" name="resumen">
+<label class="consent"><input type="checkbox" name="acepto_privacidad" value="si" required><span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a>.</span></label>
+<input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="_subject" value="Reserva · Brasa y Barra">
+<button class="btn btn-primary" type="submit">Solicitar reserva</button><p class="status" role="status" aria-live="polite"></p></form></div></div></section>
+</main>
+<footer><div class="wrap"><span>© Brasa y Barra · C. Mayor, 1 · Madrid sur</span><span>Web de demostración · negocio ficticio · <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a></span></div></footer>
+<div class="callbar"><a class="btn btn-primary" href="tel:+34600000000">Llamar · 600 000 000</a></div>
+<!-- Demo: formulario sin envio real -->
+<script>window.__SITE={demo:true,formspree:"https://formspree.io/f/DEMO",phone:"600 000 000",okMsg:"¡Recibido! Te confirmamos la reserva por teléfono.",schedule:[[[540, 1200]], [[420, 1380]], [[420, 1380]], [[420, 1380]], [[420, 1380]], [[420, 1380]], [[540, 1380]]]};</script>
+<script>
+(function(){
+var CFG=window.__SITE;
+/* reveal on scroll */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%4)*45+'ms';io.observe(el)});
+/* hours: highlight today + open now. schedule: index 0=Sunday */
+var now=new Date();var d=now.getDay();var rows=document.querySelectorAll('.hours tr');
+rows.forEach(function(r){if(+r.dataset.d===d)r.classList.add('today')});
+var badge=document.querySelector('.open-now');
+if(badge&&CFG.schedule){var spans=CFG.schedule[d]||[];var m=now.getHours()*60+now.getMinutes();
+var open=spans.some(function(s){return m>=s[0]&&m<s[1]});
+badge.classList.add(open?'on':'off');badge.querySelector('span:last-child').textContent=open?'Abierto ahora':'Cerrado ahora';}
+/* form (Formspree) */
+var f=document.querySelector('form[data-formspree]');
+if(f){var st=f.querySelector('.status');var btn=f.querySelector('button[type=submit]');
+f.addEventListener('submit',function(e){e.preventDefault();
+if(f._gotcha&&f._gotcha.value)return;if(!f.checkValidity()){f.reportValidity();return}
+if(CFG.demo){f.reset();st.className='status ok';st.textContent=CFG.okMsg+' (Demo: este mensaje no se ha enviado)';return}
+if(CFG.formspree.indexOf('XXXX')>-1){st.className='status err';st.textContent='Demo: falta conectar Formspree (ver comentario en el código).';return}
+btn.disabled=true;st.className='status';st.textContent='Enviando…';
+fetch(CFG.formspree,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){
+if(r.ok){f.reset();st.className='status ok';st.textContent=CFG.okMsg}else{throw 0}
+}).catch(function(){st.className='status err';st.textContent='No se pudo enviar. Llámanos al '+CFG.phone+'.'}).finally(function(){btn.disabled=false})});
+f._gotcha=f.querySelector('.hp');}
+})();
+</script>
+<script>
+window.FX={set:function(t){var f=document.querySelector('form[data-formspree]');if(!f)return;var r=f.querySelector('[name=resumen]');if(r)r.value=t||''}};
+(function(){var n=new Date(),z=function(x){return(x<10?'0':'')+x};var iso=n.getFullYear()+'-'+z(n.getMonth()+1)+'-'+z(n.getDate());
+document.querySelectorAll('input[type=date]').forEach(function(i){i.min=iso})})();
+</script>
+<script>
+window.PTR=(function(){
+var S={x:0,y:0,last:-1e9,down:false},rm=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+function mv(e){S.x=e.clientX;S.y=e.clientY;S.last=performance.now()}
+addEventListener('pointermove',mv,{passive:true});
+addEventListener('pointerdown',function(e){mv(e);S.down=true},{passive:true});
+addEventListener('pointerup',function(){S.down=false},{passive:true});
+addEventListener('pointercancel',function(){S.down=false},{passive:true});
+/* posición del puntero relativa a un elemento; si nadie lo mueve, un recorrido automático mantiene el efecto vivo */
+function at(el,t){var r=el.getBoundingClientRect(),live=performance.now()-S.last<3000;
+ if(live)return{x:S.x-r.left,y:S.y-r.top,w:r.width,h:r.height,live:true,down:S.down,inside:S.x>=r.left&&S.x<=r.right&&S.y>=r.top&&S.y<=r.bottom};
+ var k=t/1000;return{x:r.width*(.5+.36*Math.sin(k*.8)),y:r.height*(.5+.32*Math.sin(k*.57+1.3)),w:r.width,h:r.height,live:false,down:false,inside:true}}
+/* bucle que solo corre mientras el elemento está en pantalla */
+function loop(el,fn){var vis=true,raf=0,t0=performance.now();
+ new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!raf)raf=requestAnimationFrame(step)}).observe(el);
+ function step(now){raf=0;if(!vis||document.hidden)return;fn(now-t0,at(el,now-t0));raf=requestAnimationFrame(step)}
+ document.addEventListener('visibilitychange',function(){if(!document.hidden&&vis&&!raf)raf=requestAnimationFrame(step)});
+ raf=requestAnimationFrame(step)}
+function canvas(el,cvs,cb){var ctx=cvs.getContext('2d');
+ function fit(){var d=Math.min(devicePixelRatio||1,2),r=el.getBoundingClientRect();cvs.width=Math.max(1,Math.round(r.width*d));cvs.height=Math.max(1,Math.round(r.height*d));ctx.setTransform(d,0,0,d,0,0);if(cb)cb(r.width,r.height,ctx)}
+ fit();new ResizeObserver(fit).observe(el);return ctx}
+/* cursor con etiqueta: crece sobre los elementos con data-cur y se encoge sobre enlaces */
+function cursor(){if(!fine||rm)return;
+ var c=document.createElement('div');c.className='cur';c.innerHTML='<span></span>';document.body.appendChild(c);
+ var sp=c.firstChild,x=-99,y=-99,tx=-99,ty=-99,raf=0;
+ function f(){raf=0;x+=(tx-x)*.24;y+=(ty-y)*.24;c.style.transform='translate('+x.toFixed(1)+'px,'+y.toFixed(1)+'px)';if(Math.abs(tx-x)+Math.abs(ty-y)>.3)raf=requestAnimationFrame(f)}
+ document.addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;tx=e.clientX;ty=e.clientY;c.classList.add('on');
+  var t=e.target.closest&&e.target.closest('[data-cur],a,button,.btn,input,select,textarea,summary,[role=button]');var lab=t&&t.getAttribute&&t.getAttribute('data-cur');
+  c.classList.toggle('big',!!lab);c.classList.toggle('link',!!t&&!lab);if(lab&&sp.textContent!==lab)sp.textContent=lab;if(!raf)raf=requestAnimationFrame(f)},{passive:true});
+ document.documentElement.addEventListener('mouseleave',function(){c.classList.remove('on')})}
+return{S:S,rm:rm,fine:fine,at:at,loop:loop,canvas:canvas,cursor:cursor}})();
+</script>
+<script>
+(function(){
+PTR.cursor();
+var hero=document.getElementById('hero'),cv=document.getElementById('roots');hero.setAttribute('data-cur','Echa raíces');
+var T=[],S=[],lx=-1,ly=-1,ctx=PTR.canvas(hero,cv);
+function tip(x,y,a,w,l,c){T.push({x:x,y:y,a:a,w:w,l:l,c:c})}
+hero.addEventListener('pointerdown',function(e){var r=hero.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+ for(var i=0;i<26;i++)S.push({x:x,y:y,vx:(Math.random()-.5)*4,vy:-(1+Math.random()*3.5),l:1,s:1+Math.random()*2});
+ for(var k=0;k<5;k++)tip(x,y,Math.random()*6.283,3.4,60+Math.random()*50,k%2)});
+function frame(t,p){
+ ctx.globalCompositeOperation='destination-out';ctx.fillStyle='rgba(0,0,0,.004)';ctx.fillRect(0,0,p.w,p.h);ctx.globalCompositeOperation='source-over';
+ if(p.live){var d=Math.hypot(p.x-lx,p.y-ly);if(lx<0||d>220){lx=p.x;ly=p.y}else if(d>14&&T.length<240){tip(p.x,p.y,1.57+(Math.random()-.5)*2.4,3.4,50+Math.random()*50,Math.random()<.5?1:0);lx=p.x;ly=p.y}}
+ ctx.lineCap='round';
+ for(var i=T.length-1;i>=0;i--){var o=T[i],nx=o.x+Math.cos(o.a)*2.4,ny=o.y+Math.sin(o.a)*2.4;
+  ctx.strokeStyle=o.c?'rgba(255,237,215,.8)':'rgba(220,80,0,.95)';ctx.lineWidth=o.w;ctx.beginPath();ctx.moveTo(o.x,o.y);ctx.lineTo(nx,ny);ctx.stroke();
+  o.x=nx;o.y=ny;o.a+=(Math.random()-.5)*.35;o.l--;o.w*=.993;
+  if(o.l>0&&o.w>1.3&&Math.random()<.016&&T.length<240)tip(o.x,o.y,o.a+(Math.random()<.5?-.7:.7),o.w*.7,o.l*.7,o.c);
+  if(o.l<=0||o.w<.6||nx<-10||nx>p.w+10||ny>p.h+10)T.splice(i,1)}
+ for(var j=S.length-1;j>=0;j--){var s=S[j];s.x+=s.vx;s.y+=s.vy;s.vy+=.04;s.l-=.02;if(s.l<=0){S.splice(j,1);continue}ctx.fillStyle='rgba(255,'+(110+s.l*100|0)+','+(40+s.l*40|0)+','+s.l+')';ctx.beginPath();ctx.arc(s.x,s.y,s.s,0,6.283);ctx.fill()}}
+if(PTR.rm){var w=hero.clientWidth,h=hero.clientHeight;ctx.lineCap='round';[[.12,0],[.3,0],[.55,0]].forEach(function(q,k){ctx.strokeStyle=k%2?'rgba(255,237,215,.6)':'rgba(220,80,0,.8)';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(w*q[0],h*.65);ctx.bezierCurveTo(w*(q[0]+.05),h*.8,w*(q[0]-.04),h*.9,w*(q[0]+.03),h)  ;ctx.stroke()})}
+else PTR.loop(hero,function(t,p){frame(t,p)});
+})();
+</script>
+</body></html>
